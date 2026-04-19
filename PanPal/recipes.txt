@@ -1,0 +1,44 @@
+RECIPE
+Title:Tea
+Ingredients:
+Water
+Milk
+Sugar
+Sugar
+Cardamom
+END_INGREDIENTS
+Instructions:
+Boil milk and water, add sugar, cardamom and tea, boil again and serve
+END_RECIPE
+RECIPE
+Title:Scrambled Eggs
+Ingredients:
+Eggs
+Butter
+Salt & Pepper
+END_INGREDIENTS
+Instructions:
+Beat the eggs, add seasoning, cook with butter
+END_RECIPE
+RECIPE
+Title:Pancakes
+Ingredients:
+Eggs
+Milk
+Sugar
+Flour
+Butter
+END_INGREDIENTS
+Instructions:
+Mix the ingredients in a bowl. Cook them on a pan with butter.
+END_RECIPE
+RECIPE
+Title:Fruit Salad
+Ingredients:
+Apple
+Banana
+Orange
+END_INGREDIENTS
+Instructions:
+Chop all the friuts and mix in a bowl. Serve
+END_RECIPE

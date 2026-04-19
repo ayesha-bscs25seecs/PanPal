@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PanPal/PanPal.vcxproj" Id="2546b3a6-e113-4f8a-a3bc-43d2ebfab464" />
+</Solution>

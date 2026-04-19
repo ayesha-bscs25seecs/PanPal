@@ -1,0 +1,16 @@
+Milk:Almond milk, Soy milk, Oat milk
+Eggs:Flaxseed, Chia seeds, Applesauce
+Butter:Coconut oil, Olive oil, Margarine
+Oil:Applesauce, Yogurt, Avocado oil
+Sugar:Honey, Maple syrup, Stevia
+Flour:Whole wheat flour, Almond flour, Oat flour
+Cream:Coconut cream, Greek yogurt, Cashew cream
+Yogurt:Coconut yogurt, Soy yogurt, Almond yogurt
+Honey:Maple syrup, Agave syrup, Brown sugar
+Salt:Soy sauce, Miso paste, Seaweed flakes
+Vinegar:Lemon juice, Lime juice, Apple cider vinegar
+Cheese:Nutritional yeast, Vegan cheese, Tofu
+Chicken stock:Vegetable stock, Mushroom broth, Water + herbs
+Soy sauce:Coconut aminos, Tamari, Fish sauce
+Mayonnaise:Greek yogurt, Avocado, Hummus
+Tomato paste:Red bell pepper puree, Pumpkin puree, Tomato sauce

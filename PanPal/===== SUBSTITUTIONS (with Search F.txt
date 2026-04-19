@@ -1,0 +1,97 @@
+            // ===== SUBSTITUTIONS (with Search Filter) =====
+/**else if (currentScreen == SUBSTITUTIONS) {
+    // ---- Title ----
+    DrawRectangleRounded(
+        { 240, 15, (float)MeasureText("Ingredient Substitutions", 32) + 20, 40 },
+        0.25f, 8, Color{ 255,255,255,180 }
+    );
+    DrawText("Ingredient Substitutions", 250, 20, 32, btn);
+
+    // ---- Search Input ----
+    DrawRectangleRounded({ 50, 70, 600, 40 }, 0.25f, 6, WHITE);
+    DrawText("Search: ", 60, 78, 20, DARKGRAY);
+    DrawText(searchText.c_str(), 140, 78, 20, BLACK);
+
+    // Capture user typing
+    if (isTypingSearch) {
+        int key = GetCharPressed();
+        while (key > 0) {
+            if ((key >= 32 && key <= 125)) searchText.push_back((char)key);
+            key = GetCharPressed();
+        }
+        if (IsKeyPressed(KEY_BACKSPACE) && !searchText.empty()) searchText.pop_back();
+        if (IsKeyPressed(KEY_ENTER)) isTypingSearch = false;
+    }
+
+    // Detect click to start typing
+    Rectangle searchBox = { 50, 70, 600, 40 };
+    if (CheckCollisionPointRec(mouse, searchBox) && IsMouseButtonPressed(MOUSE_LEFT_BUTTON)) {
+        isTypingSearch = true;
+    }
+
+    // ---- Instruction Text ----
+    DrawRectangleRounded(
+        { 225, 120, (float)MeasureText("Select an ingredient to see substitutions", 20) + 20, 32 },
+        0.25f, 8, Color{ 255,255,255,180 }
+    );
+    DrawText("Select an ingredient to see substitutions", 230, 125, 20, textColor);
+
+    // ---- Two-column layout for ingredient buttons ----
+    int colWidth = 250;
+    int rowHeight = 50;
+    int startX[2] = { 50, 320 };
+    int startY = 170;
+    int totalRows = 0;
+
+    for (int i = 0; i < subCount; i++) {
+        // Filter based on search text
+        if (!searchText.empty() && subIngredients[i].find(searchText) == string::npos) continue;
+
+        int col = totalRows % 2;
+        int row = totalRows / 2;
+        Rectangle r = { startX[col], startY + row * rowHeight, 220, 40 };
+        bool h = CheckCollisionPointRec(mouse, r);
+        DrawRectangleRounded(r, 0.3f, 6, h ? hover : btn);
+        DrawText(subIngredients[i].c_str(), r.x + 10, r.y + 10, 20, textColor);
+
+        if (h && IsMouseButtonPressed(MOUSE_LEFT_BUTTON)) {
+            analytics.subUsage[i]++;
+            selectedSub = i;
+            PlaySound(clickSound);
+        }
+
+        totalRows++;
+    }
+
+    // ---- Fixed Right-side Substitution Box ----
+    int boxX = 700;
+    int boxY = 70;
+    int boxWidth = 250;
+    int boxHeight = 400;
+    DrawRectangleRounded({ (float)boxX, (float)boxY, (float)boxWidth, (float)boxHeight }, 0.25f, 8, WHITE);
+
+    DrawText("Substitutions:", boxX + 10, boxY + 10, 22, btn);
+
+    if (selectedSub != -1) {
+        DrawWrappedText(subValues[selectedSub], boxX + 10, boxY + 40, 20, boxWidth - 20, BLACK);
+    }
+    else {
+        DrawText("Select an ingredient", boxX + 10, boxY + 40, 20, DARKGRAY);
+    }
+
+    // ---- Back button ----
+    Rectangle backBtn = { 700, 500, 120, 40 };
+    bool hBack = CheckCollisionPointRec(mouse, backBtn);
+    DrawRectangleRounded(backBtn, 0.3f, 6, hBack ? hover : btn);
+    DrawText("Back", backBtn.x + 25, backBtn.y + 10, 20, textColor);
+    if (hBack && IsMouseButtonPressed(MOUSE_LEFT_BUTTON)) {
+        PlaySound(clickSound);
+        StartScreenTransition(MAIN_MENU);
+        selectedSub = -1;
+        searchText.clear();
+        isTypingSearch = false;
+    }
+    }
+
+    */
+      
